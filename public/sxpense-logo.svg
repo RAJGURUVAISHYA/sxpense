@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 160" role="img" aria-labelledby="title desc">
+  <title id="title">sxpense logo</title>
+  <desc id="desc">Minimalist sxpense logo mark and wordmark.</desc>
+  <rect x="8" y="8" width="112" height="112" rx="36" fill="#ffffff"/>
+  <rect x="8.75" y="8.75" width="110.5" height="110.5" rx="35.25" fill="none" stroke="rgba(9,9,11,0.08)" stroke-width="1.5"/>
+  <path d="M83 30H53.5C42.7 30 34 38.7 34 49.5c0 6 2.8 11.5 7.4 15.1l23.2 16.3c3 2.1 4.9 5.7 4.9 9.4 0 6.3-5.2 11.5-11.5 11.5H37.7" fill="none" stroke="#09090b" stroke-linecap="round" stroke-width="7.4"/>
+  <path d="M45.5 29.5 79.8 85.1" fill="none" stroke="#10b981" stroke-linecap="round" stroke-width="7.4"/>
+  <g fill="#09090b">
+    <text x="150" y="90" font-family="DM Sans, Arial, sans-serif" font-size="64" font-weight="600" letter-spacing="-3">sxpense</text>
+  </g>
+</svg>
